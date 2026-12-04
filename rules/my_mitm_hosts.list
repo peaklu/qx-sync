@@ -1,2 +1,2 @@
 # 注意：QX 的 mitm hostname 必须是一行，用逗号分隔
-*.google.com, *.googleapis.com, *.apple.com, *.icloud.com, *.instagram.com
+-*.apple.com, -*.icloud.com, -*.icloud.com.cn, -*.itunes.com, -*.mzstatic.com, -*.push.apple.com, -*.alipay.com, -*.alipayobjects.com, -*.tenpay.com, -*.wechat.com, -*.qpic.cn, -*.gtimg.com, -*.servicewechat.com, -*.jdpay.com, -*.95516.com, -*.unionpay.com, -*.bank*, -*.china*, -*.ccb.com, -*.cmbchina.com, -*.spdb.com.cn, -*.cib.com.cn, -*.cebbank.com, -*.pingan.com, -aweme*.snssdk.com, -v*.pstatp.com, -www.google.com, -*.office.com, -*.office365.com, -*.outlook.com, -*.microsoftonline.com, -*.autodiscover.*, *.zhihu.com, *.weibo.cn, *.weibo.com, edith.xiaohongshu.com, *.snssdk.com, *.amap.com, *.pinduoduo.com, *.jd.com, notability.com, wx.10086.cn
