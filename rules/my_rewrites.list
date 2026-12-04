@@ -3,7 +3,11 @@
 # 谷歌重定向
 ^https?:\/\/(www\.)?google\.cn url 302 https://www.google.com
 
+# Notability 无限会员
+^https?://notability\.com/(global|subscriptions) url script-response-body https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/notability/notability.js
 
+# 移动签到
+^https?://wx\.10086\.cn/qwhdhub/ url script-request-header https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/cmcc/cmcc.js
 
 # 开发调试 Mock (示例)
 # ^https:\/\/api\.test\.com\/v1\/user url response-body "vip":false response-body "vip":true
