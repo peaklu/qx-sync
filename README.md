@@ -6,7 +6,7 @@ QX-Config-Sync 不只是一套“配置同步脚本”。它首先是一份面�
 
 **不想研究规则语法？直接使用生成好的配置。想自己掌控？Fork 后只维护一份 `config.yaml`，剩下的交给 GitHub Actions。**
 
-[立即使用本地化配置](https://raw.githubusercontent.com/suversal/qx-config-sync/main/MyQuantumultX_Local.conf) · [查看自动构建状态](https://github.com/suversal/qx-config-sync/actions)
+[立即使用本地化配置](https://raw.githubusercontent.com/peaklu/qx-config-sync/main/MyQuantumultX_Local.conf) · [查看自动构建状态](https://github.com/peaklu/qx-config-sync/actions)
 
 ---
 
@@ -33,7 +33,7 @@ QX-Config-Sync 不只是一套“配置同步脚本”。它首先是一份面�
 2. 复制下面的配置地址：
 
    ```text
-   https://raw.githubusercontent.com/suversal/qx-config-sync/main/MyQuantumultX_Local.conf
+   https://raw.githubusercontent.com/peaklu/qx-config-sync/main/MyQuantumultX_Local.conf
    ```
 
 3. 在 Quantumult X 中打开配置文件管理，选择“下载配置”，粘贴地址并导入。
@@ -88,7 +88,7 @@ QX-Config-Sync 不只是一套“配置同步脚本”。它首先是一份面�
 建议先尝试“下载配置”，使用本项目的本地化配置地址：
 
 ```text
-https://raw.githubusercontent.com/suversal/qx-config-sync/main/MyQuantumultX_Local.conf
+https://raw.githubusercontent.com/peaklu/qx-config-sync/main/MyQuantumultX_Local.conf
 ```
 
 如果当前网络无法访问 GitHub Raw，可以先在电脑或浏览器中下载 `MyQuantumultX_Local.conf`，发送到 iPhone 后再选择“导入配置”。
