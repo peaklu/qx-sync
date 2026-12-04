@@ -51,7 +51,6 @@ patches:
 # ------------------------------------------------------------------------------
 # 这里的 Key-Value 会强制覆盖底包中的对应项
 general:
-  geoip-url: "https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb"
   resource_parser_url: "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js"
   server_check_url: "http://cp.cloudflare.com/generate_204"
 # ------------------------------------------------------------------------------
