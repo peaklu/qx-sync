@@ -29,9 +29,15 @@ patches:
 
   # 2. 排除不需要的 DNS
   dns:
-    # 移除no-ipv6配置，开启ipv6
-    keywords: ["no-ipv6"]
-
+    keywords:
+      - "no-system"
+      - "no-ipv6"
+      - "server=223.5.5.5"
+      - "server=119.29.29.29"
+      - "icloud"
+      - "tencent"
+      - "weixin"
+      - "alias"
   # 3. 排除不需要的本地分流 (慎用)
   filter_local:
      keywords: ["github"]
@@ -54,9 +60,34 @@ general:
 
 # 1. 自定义 DNS
 dns:
-  # 你的域名走内网DNS
-  #- "server=/suversal.com/192.168.1.1"
-
+  - "no-system"
+  - "no-ipv6"
+  - "prefer-doh3"
+  - "doh-server=https://dns.alidns.com/dns-query, https://doh.pub/dns-query"
+  - "server=223.5.5.5"
+  - "server=119.29.29.29"
+  - "server=/*.icloud.com/119.29.29.29"
+  - "server=/*.icloud.com.cn/119.29.29.29"
+  - "server=/*.tencent.com/119.29.29.29"
+  - "server=/*.weixin.com/119.29.29.29"
+  - "server=/*.taobao.com/223.5.5.5"
+  - "server=/*.tmall.com/223.5.5.5"
+  - "server=/*.alipay.com/223.5.5.5"
+  - "server=/*.alicdn.com/223.5.5.5"
+  - "server=/*.aliyun.com/223.5.5.5"
+  - "server=/*.jd.com/119.29.29.29"
+  - "server=/*.qq.com/119.29.29.29"
+  - "server=/*.bilibili.com/119.29.29.29"
+  - "server=/*.hdslb.com/119.29.29.29"
+  - "server=/*.dl.playstation.net/119.29.29.29"
+  - "server=/*.bytedance.com/180.184.1.1"
+  - "server=/*.douyin.com/180.184.1.1"
+  - "server=/*.toutiao.com/180.184.1.1"
+  - "alias = /iosapps.itunes.apple.com/iosapps.itunes.apple.com.download.ks-cdn.com"
+  # 仍需优先走系统默认DNS
+  - "server=/myrouter.local/system"
+  - "server=/tplogin.cn/system"
+  - "server=/*.meanwell.cc/system"
 # ------------------------------------------------------------------------------
 # [映射] 策略组映射 (Policy Map)
 # ------------------------------------------------------------------------------
@@ -156,3 +187,6 @@ mitm:
   # Hostname 列表 (追加/覆盖)
   # 这是一个很长的字符串，强烈建议放在文件里引用
   #hostname: "file://rules/my_mitm_hosts.list"
+  skip_validating_cert: false
+  force_sni_domain_name: false
+  hostname: "file://rules/custom_mitm_hosts.list"
