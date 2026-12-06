@@ -83,9 +83,18 @@ dns:
   - "server=/*.douyin.com/180.184.1.1"
   - "server=/*.toutiao.com/180.184.1.1"
   - "alias = /iosapps.itunes.apple.com/iosapps.itunes.apple.com.download.ks-cdn.com"
+  # —— iOS / macOS 系统更新 OTA 下载（苏州首选金山云） ——
+  - "alias = /updates.cdn-apple.com/updates.cdn-apple.com.download.ks-cdn.com"
+  - "alias = /swcdn.apple.com/swcdn.apple.com.download.ks-cdn.com"
+  - "alias = /swdist.apple.com/swdist.apple.com.download.ks-cdn.com"
+  # —— 备选：金山云抽风时，取消下面注释换阿里昆仑 ——
+  # - "alias = /updates.cdn-apple.com/updates.cdn-apple.com.w.kunlunca.com"
+  # - "alias = /swcdn.apple.com/swcdn.apple.com.w.kunlunca.com"
+  # - "alias = /swdist.apple.com/swdist.apple.com.w.kunlunca.com"
   # 仍需优先走系统默认DNS
   - "server=/myrouter.local/system"
   - "server=/tplogin.cn/system"
+  - "server=/*.megmeet.com/system"
   - "server=/*.meanwell.cc/system"
 # ------------------------------------------------------------------------------
 # [映射] 策略组映射 (Policy Map)
