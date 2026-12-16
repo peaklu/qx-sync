@@ -6,7 +6,7 @@ QX-Config-Sync 不只是一套“配置同步脚本”。它首先是一份面�
 
 **不想研究规则语法？直接使用生成好的配置。想自己掌控？Fork 后只维护一份 `config.yaml`，剩下的交给 GitHub Actions。**
 
-[立即使用本地化配置](https://raw.githubusercontent.com/peaklu/qx-config-sync/main/MyQuantumultX_Local.conf) · [查看自动构建状态](https://github.com/peaklu/qx-config-sync/actions)
+[立即使用本地化配置](https://raw.githubusercontent.com/peaklu/qx-config-sync/main/MyQuantumultX_Local.conf) · [查看自动构建状态](https://github.com/peaklu/qx-sync/actions)
 
 ---
 
